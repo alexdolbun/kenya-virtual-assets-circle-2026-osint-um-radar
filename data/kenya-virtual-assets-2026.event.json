@@ -1,0 +1,179 @@
+{
+  "kenya-treasury-circle-usdc-2026": {
+    "type": "event",
+    "slug": "kenya-treasury-circle-usdc-2026",
+    "name": "Kenya National Treasury x Circle — virtual assets, USDC and the VASP framework",
+    "title": "Kenya National Treasury x Circle, 4 December 2026 — CS John Mbadi with Jeremy Allaire on the VASP Act, USDC and digital finance",
+    "sub": "Friday 4 December 2026 · The National Treasury, Nairobi · Cabinet Secretary John Mbadi receives Circle CEO Jeremy Allaire, with NIFCA, the Special Envoy on Technology and the Virtual Assets Chamber in the room · KES local-first, x402 · Kwa Kiswahili: Waziri John Mbadi na Jeremy Allaire wa Circle walikutana Nairobi tarehe 4 Desemba 2026 kujadili VASP Act 2025, Kanuni za 2026 na fursa za USDC katika masoko ya mitaji.",
+    "desc": "A working meeting at Kenya's National Treasury on 4 December 2026, reported by the Treasury itself: Cabinet Secretary John Mbadi held discussions with Jeremy Allaire, co-founder and CEO of Circle, on Kenya's evolving virtual-assets regulatory framework and opportunities in digital finance, with Saeeda Jaffar (Circle MD, Middle East & Africa), Nima Elmi (Circle VP, Strategy & Policy), Daniel Mainda (CEO, NIFCA), Ambassador Philip Thigo (Special Envoy on Technology) and Allan Kakai (Director, Virtual Assets Chamber) also present. The Treasury's stated framing: after enactment of the Virtual Asset Service Providers Act, Kenya is positioning itself to attract investment, enable more efficient cross-border payments and lower transaction costs, and through the Treasury and NIFCA is committing to a secure, predictable and competitive regulatory environment that supports innovation, protects consumers and safeguards financial stability. The statutory detail behind that sentence: the VASP Act, 2025 creates mandatory licensing with a dual supervisor — CBK for payment, custody, fiat conversion and stablecoin issuance; CMA for exchanges, brokerage, tokenisation and investment products — and the VASP Regulations, 2026 were gazetted on 22 July 2026 as Legal Notice No. 134, with CBK/CMA operationalisation notice on 13 November 2026 and a requirement for a real Kenyan presence (local office, local management, Kenyan bank relationship). The meeting sat inside a wider Circle week in Africa: an MOU with Luno covering South Africa, Nigeria and Kenya on 1 December, and an MOU with the Nairobi Securities Exchange on 3 December to explore USDC and Arc for cross-border investment flows, settlement and dividend distribution. NO OUTCOME IS CLAIMED: the Treasury announced no licence, no timeline and no programme; Circle's own releases state that specific initiatives remain subject to further evaluation, agreement and regulatory requirements. BILINGUAL RECORD: a Kiswahili summary follows, because this is a Kenyan policy event and Swahili is a working language of the audience it affects. KWA KISWAHILI: Tarehe 4 Desemba 2026, Waziri wa Hazina John Mbadi alikutana na Mkurugenzi Mtendaji wa Circle, Jeremy Allaire, katika ofisi za Hazina jijini Nairobi, kujadili mfumo wa sheria wa mali pepe (VASP Act 2025 na Kanuni za 2026) na fursa za fedha za kidijitali. Walikuwepo pia Saeeda Jaffar na Nima Elmi wa Circle, Daniel Mainda wa NIFCA, Balozi Philip Thigo (Mjumbe Maalum wa Teknolojia) na Allan Kakai wa Baraza la Mali Pepe. Serikali ilisema lengo ni kuvutia uwekezaji, kupunguza gharama za malipo ya kimataifa na kulinda watumiaji. Hakuna leseni wala mpango mpya uliotangazwa. Public OSINT only; not investment advice; publish_x=false pending human review.",
+    "descSw": "Tarehe 4 Desemba 2026: Waziri wa Hazina ya Kitaifa, Mhe. John Mbadi, alikutana na mwanzilishi na Mkurugenzi Mtendaji wa Circle, Jeremy Allaire, jijini Nairobi kujadili mfumo wa Kenya wa rasilimali pepe (Virtual Asset Service Providers Act, 2025) na fursa za fedha kidijitali. Walihudhuria pia Saeeda Jaffar na Nima Elmi wa Circle, Daniel Mainda (Mkurugenzi Mtendaji wa NIFCA), Balozi Philip Thigo (Mwakilishi Maalum wa Teknolojia wa Rais) na Allan Kakai (Virtual Assets Chamber). Chanzo: chapisho rasmi la Hazina, @KeTreasury, 4 Desemba 2026.",
+    "city": "Nairobi",
+    "country": "Kenya",
+    "iso2": "KE",
+    "tz": "Africa/Nairobi",
+    "date": "Friday 4 December 2026 (Africa/Nairobi, GMT+3) — held",
+    "startDate": "2026-12-04T00:00:00+03:00",
+    "venue": "The National Treasury, Treasury Building, Harambee Avenue, Nairobi, Kenya",
+    "venue_disclosed": false,
+    "lat": -1.2893038,
+    "lng": 36.8247008,
+    "pin_type": "org_hq",
+    "precision": "org_hq",
+    "pinSource": "OpenStreetMap way 106296560, 'Treasury Building', Harambee Avenue, Nairobi CBD — -1.2893038 / 36.8247008 (Nominatim, read 2026-12-05). No AI or diffusion geography.",
+    "pinNote": "The Treasury's post does not state a venue. This pin is the National Treasury headquarters, i.e. where the host institution sits — not a confirmed meeting room. Read it as an institutional pin, not a venue claim.",
+    "organizer": "The National Treasury and Economic Planning, Republic of Kenya",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "theme": "Virtual-assets regulation, stablecoin rails, cross-border payments and Nairobi as a capital-formation gateway",
+    "host": "Hon. FCPA John Mbadi Ng'ongo, Cabinet Secretary, The National Treasury and Economic Planning",
+    "dateConfidence": "high",
+    "confidence": "HIGH on the meeting, the participants and the Treasury's stated framing (the Treasury's own post); HIGH on the statutory sequence (VASP Act 2025, Regulations gazetted 22 July 2026, CBK/CMA notice 13 November 2026)",
+    "status": "HELD 4 December 2026. Records the meeting and the memoranda around it; asserts no licence, programme or timeline. Draft; publish_x=false pending human review.",
+    "currencies": [
+      "KES",
+      "EUR",
+      "USD",
+      "USDC",
+      "GBP",
+      "JPY",
+      "CNY",
+      "AED",
+      "INR"
+    ],
+    "languages": [
+      "en",
+      "fr",
+      "ar",
+      "pt",
+      "zh",
+      "ru",
+      "hi",
+      "de",
+      "es"
+    ],
+    "publish_x": false,
+    "relations": [
+      {
+        "name": "John Mbadi Ng'ongo",
+        "slug": "john-mbadi",
+        "href": "/person/john-mbadi",
+        "relation": "Host — Cabinet Secretary, National Treasury",
+        "type": "person"
+      },
+      {
+        "name": "Jeremy Allaire",
+        "slug": "jeremy-allaire",
+        "href": "/person/jeremy-allaire",
+        "relation": "Circle CEO, led the Circle delegation",
+        "type": "person"
+      },
+      {
+        "name": "Saeeda Jaffar",
+        "slug": "saeeda-jaffar",
+        "href": "/person/saeeda-jaffar",
+        "relation": "Present — Circle MD, Middle East & Africa",
+        "type": "person"
+      },
+      {
+        "name": "Nima Elmi",
+        "slug": "nima-elmi",
+        "href": "/person/nima-elmi",
+        "relation": "Present — Circle VP, Strategy & Policy",
+        "type": "person"
+      },
+      {
+        "name": "Daniel Mainda",
+        "slug": "daniel-mainda",
+        "href": "/person/daniel-mainda",
+        "relation": "Present — CEO, NIFCA",
+        "type": "person"
+      },
+      {
+        "name": "Philip Thigo",
+        "slug": "philip-thigo",
+        "href": "/person/philip-thigo",
+        "relation": "Present — Special Envoy on Technology",
+        "type": "person"
+      },
+      {
+        "name": "Allan Kakai",
+        "slug": "allan-kakai",
+        "href": "/person/allan-kakai",
+        "relation": "Present — Director, Virtual Assets Chamber",
+        "type": "person"
+      },
+      {
+        "name": "Circle Internet Group",
+        "slug": "circle",
+        "href": "/company/circle",
+        "relation": "Delegation",
+        "type": "org"
+      },
+      {
+        "name": "The National Treasury and Economic Planning (Kenya)",
+        "slug": "national-treasury-kenya",
+        "href": "/company/national-treasury-kenya",
+        "relation": "Host institution",
+        "type": "org"
+      },
+      {
+        "name": "Nairobi International Financial Centre Authority",
+        "slug": "nifca",
+        "href": "/company/nifca",
+        "relation": "Named in the Treasury's account",
+        "type": "org"
+      },
+      {
+        "name": "Virtual Assets Chamber of Commerce",
+        "slug": "virtual-assets-chamber",
+        "href": "/company/virtual-assets-chamber",
+        "relation": "Industry body represented",
+        "type": "org"
+      }
+    ],
+    "photos": [],
+    "photoQaa": "NONE SHIPPED. The Treasury post carries three official photographs of the meeting; they are cited as sources, not re-hosted — organiser rights and the absence of a per-person caption check mean no frame is used as a hero. No AI imagery, no stock substitute.",
+    "links": [
+      {
+        "label": "X — @KeTreasury post (source)",
+        "href": "https://x.com/KeTreasury/status/2128879833937580150"
+      },
+      {
+        "label": "X — @jerallaire follow-up",
+        "href": "https://x.com/jerallaire/status/2129050699870949619"
+      },
+      {
+        "label": "Circle — NSE collaboration",
+        "href": "https://www.circle.com/pressroom/nairobi-securities-exchange-and-circle-collaborate-to-explore-onchain-infrastructure-for-capital-markets-in-kenya"
+      },
+      {
+        "label": "Circle — Luno MOU",
+        "href": "https://www.circle.com/pressroom/luno-partners-with-circle-to-explore-the-next-generation-of-finance-in-africa"
+      }
+    ],
+    "sources": [
+      "https://x.com/KeTreasury/status/2128879833937580150",
+      "https://x.com/jerallaire/status/2129050699870949619",
+      "https://www.circle.com/pressroom/nairobi-securities-exchange-and-circle-collaborate-to-explore-onchain-infrastructure-for-capital-markets-in-kenya",
+      "https://www.circle.com/pressroom/luno-partners-with-circle-to-explore-the-next-generation-of-finance-in-africa",
+      "https://www.spencer-west.com/news/kenyas-virtual-asset-service-providers-regulations-2026-regulatory-framework-now-operational",
+      "https://www.pwc.com/ke/en/assets/pdf/legal-alert-virtual-assets-service-providers-2026.pdf"
+    ],
+    "attribution": "Mapped by Aleksei Dolgikh @alexdolbun — public OSINT only, verified 2026-12-05.",
+    "suppressAutoLinks": true,
+    "crossSiteLinks": true,
+    "alphaWatchlist": [
+      {
+        "h": "2027",
+        "text": "First licence grants under the VASP Regulations 2026 — and whether an offshore stablecoin issuer is licensed, refused, or served from a regulated affiliate outside Kenya."
+      },
+      {
+        "h": "2027",
+        "text": "Whether the NSE-Circle MOU produces a settlement or dividend-distribution pilot, which would be the first concrete Kenyan capital-markets use of USDC."
+      },
+      {
+        "h": "2026-27",
+        "text": "How the Treasury resolves the digital-asset tax line that industry says is ambiguous (taxable asset vs taxable event vs taxpayer)."
+      }
+    ]
+  }
+}
