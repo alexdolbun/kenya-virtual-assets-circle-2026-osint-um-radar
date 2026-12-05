@@ -96,16 +96,23 @@ bash scripts/deploy-worker.sh
 ```
 The standing `event-photo-assets-qaa` gate prints FAIL (hero-less nodes, pre-existing debt) and does not abort.
 
-## Repo map
+## Ecosystem entry points (the "accelerator" ask)
 
-```
-README.md                     this pack: sources, verification table, carve-outs, deploy note
-data/kenya-virtual-assets-2026.nodes.json   12 verified nodes (7 people, 5 orgs), KES-first
-data/kenya-virtual-assets-2026.event.json   1 event node (Nairobi, 4 Dec 2026)
-scripts/patch-kenya-virtual-assets-20261205.py  idempotent additive patcher for the UM worker
-sources.md                    the primary post verbatim + every URL used
-x-post-draft.md               the "Q4 2026 @alexdolbun" draft (not posted) + image plan
-atl-note.md                   why ArcticTradeLanes carries no node for this event
-```
+The brief asked for accelerators / related orgs in a GitHub dataset. No accelerator appears in the Treasury's
+post, Circle's releases or the VASP instruments, so none is invented. What the source material does support,
+and what is carried in `kenya-virtual-assets-2026.nodes.json`:
 
-Maintained by Aleksei Dolgikh (@alexdolbun) for UnicornsMap.com $UM-Radar. Public OSINT only; not investment advice.
+| Body | Function a founder/investor actually uses | Node |
+|---|---|---|
+| NIFCA | Certification into the NIFC framework — the state's on-ramp for financial firms, funds and fintechs | `nifca` |
+| Virtual Assets Chamber of Commerce | Industry body that carried the VASP consultation; the lobbying front door | `virtual-assets-chamber` |
+| NSE | Listing and now an onchain-settlement MOU with Circle | `nairobi-securities-exchange` |
+| National Treasury | The licensing authority's parent ministry; publishes the regulations | `national-treasury-kenya` |
+
+Repo: `github.com/alexdolbun/kenya-virtual-assets-circle-2026-osint-um-radar` (public, pushed 2026-12-05).
+
+## Full route sweep (local, wrangler dev --local, port 8798)
+
+13/13 routes HTTP 200 — 7 `/person/*` (47,954–49,705 B, each with the Kiswahili block), 5 `/company/*`
+(41,966–44,917 B), 1 `/radar/kenya-treasury-circle-usdc-2026` (25,184 B, Kiswahili line). Zero `zo.space`
+links on any of them. `/api/radar/geojson.json` = 1,600 features.
